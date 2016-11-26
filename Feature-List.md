@@ -47,12 +47,6 @@
   * Delete vendor
   * List all vendors
   * List a single vendor
-* Task Service
-  * Create a new task
-  * Edit task data
-  * Delete task
-  * List all task
-  * List a single task
 * Sales Service
   * Create order
   * Edit order
@@ -77,3 +71,10 @@
 # Could
 * Account Service
   * Personal data of each tenant
+
+* Task Service
+  * Create a new task
+  * Edit task data
+  * Delete task
+  * List all task
+  * List a single task
