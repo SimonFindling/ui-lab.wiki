@@ -84,3 +84,5 @@
   * List all task
   * List a single task
 
+* Sales Service
+  * status update (open/finished)
