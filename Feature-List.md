@@ -21,6 +21,7 @@
 # Must
 ## Admin Panel
 * Account Service
+  * test
 * Tenant Service
 
 ## User Panel
