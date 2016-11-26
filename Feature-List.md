@@ -70,6 +70,9 @@
 
 * Vendor Service
   * Search for vendors
+  * discount
+  * order history
+
 # Could
 * Account Service
   * Personal data of each tenant
