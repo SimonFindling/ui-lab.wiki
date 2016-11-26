@@ -21,7 +21,12 @@
 # Must
 ## Admin Panel
 * Account Service
-  * test
+  * Create a new account
+  * Update account data
+  * Upgrade account from prospect to customer
+  * List all accounts
+  * Add and removed services for a customer
+  * Delete account
 * Tenant Service
 
 ## User Panel
