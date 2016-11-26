@@ -65,6 +65,8 @@
 
 * Product Service
   * Search for products
+  * measurements
+  * units
 
 * Vendor Service
   * Search for vendors
@@ -78,3 +80,4 @@
   * Delete task
   * List all task
   * List a single task
+
